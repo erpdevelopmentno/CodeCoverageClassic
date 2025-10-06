@@ -7,5 +7,6 @@
     "al-test-runner.sendDebugTelemetry": false,
     "cSpell.words": [
         "ERPD"        
-    ]
+    ],
+    "vim.useSystemClipboard": true
 }
