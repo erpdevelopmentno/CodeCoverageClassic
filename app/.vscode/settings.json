@@ -8,5 +8,6 @@
     "cSpell.words": [
         "ERPD"        
     ],
-    "vim.useSystemClipboard": true
+    "vim.useSystemClipboard": true,
+    "xliffSync.baseFile": "Code Coverage Classic.da-DK.xlf"
 }

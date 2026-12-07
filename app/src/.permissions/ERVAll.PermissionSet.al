@@ -1,4 +1,4 @@
-permissionset 72653575 "ERV All"
+permissionset 53575 "ERV All"
 {
     Access = Internal;
     Assignable = true;
@@ -9,6 +9,7 @@ permissionset 72653575 "ERV All"
          page "ERV Code Classic" = X,
          page "ERV Code Coverage Setup" = X,
          page "ERV Coverage Classic" = X,
+         page "ERV Item List" = X,
          table "ERV Code Coverage Setup" = X,
          tabledata "ERV Code Coverage Setup" = RIMD;
 

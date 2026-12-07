@@ -1,4 +1,4 @@
-codeunit 72653579 "ERV Coverage Setup Install"
+codeunit 53579 "ERV Coverage Setup Install"
 {
     [EventSubscriber(ObjectType::Codeunit, Codeunit::"Guided Experience", 'OnRegisterAssistedSetup', '', true, true)]
     local procedure RegisterERVSetup()

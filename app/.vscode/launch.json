@@ -2,21 +2,17 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "DanVals Sandbox 09/25",
-            "tenant": "88dbfd9f-5d8d-41f2-a96a-c4c098b6779f",    
-            "type": "al",
+            "name": "DanVals Sandbox 08/12/25",
+            "tenant": "88dbfd9f-5d8d-41f2-a96a-c4c098b6779f",
             "request": "launch",
+            "type": "al",
             "environmentType": "Sandbox",
-            "environmentName": "DanVals_Sandbox_2025-09-23",
-            "breakOnError": true,
-            "breakOnRecordWrite": false,
+            "environmentName": "DanVals_Sandbox_2025-12-08",
+            "breakOnError": false,
             "launchBrowser": true,
-            "enableSqlInformationDebugger": true,
             "enableLongRunningSqlStatements": true,
-            "longRunningSqlStatementsThreshold": 500,
-            "numberOfSqlStatements": 10,
-            //"schemaUpdateMode": "ForceSync"
-            "schemaUpdateMode": "Synchronize"
+            "enableSqlInformationDebugger": true,
+            "schemaUpdateMode": "ForceSync",
         },
         {
             "name": "ERP Development DevSandbox02",

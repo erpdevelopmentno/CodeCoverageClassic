@@ -1,4 +1,4 @@
-page 72653577 "ERV Code Coverage Setup"
+page 53577 "ERV Code Coverage Setup"
 {
     ApplicationArea = All;
     Caption = 'ERP Code Coverage Setup';

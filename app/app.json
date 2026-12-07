@@ -2,7 +2,7 @@
   "id": "8c934e76-be60-4939-bfc0-87527c22da94",
   "name": "Code Coverage Classic",
   "publisher": "ERP Development AS",
-  "version": "1.0.0.0",
+  "version": "1.0.0.2",
   "brief": "Code Coverage Classic",
   "description": "The Classic Code Coverage from Dynamics NAV",
   "privacyStatement": "https://www.erpdevelopment.no/privacy",
@@ -15,10 +15,11 @@
   "screenshots": [],
   "platform": "1.0.0.0",
   "application": "24.0.0.0",
+  "runtime": "15.2",
   "idRanges": [
     {
-      "from": 72653575,
-      "to": 72653579
+      "from": 53575,
+      "to": 53579
     }
   ],
   "features": [
