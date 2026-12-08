@@ -25,6 +25,14 @@ page 53578 "ERV Item List"
                 {
                     ToolTip = 'Specifies a description of the item.';
                 }
+                field("Assembly BOM"; Rec."Assembly BOM")
+                {
+                    ToolTip = 'Specifies if the item is an assembly BOM, meaning it has BOM components.';
+                }
+                field("ERV No. of BOM Components"; Rec."ERV No. of BOM Components")
+                {
+                    ToolTip = 'Specifies the number of BOM component lines for the item.';
+                }
                 field(Type; Rec.Type)
                 {
                     ToolTip = 'Specifies whether the item is an inventory item, a non-inventory item, or a service.';

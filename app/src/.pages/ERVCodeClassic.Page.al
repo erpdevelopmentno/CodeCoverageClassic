@@ -7,7 +7,7 @@ Page 53575 "ERV Code Classic"
     ModifyAllowed = false;
     PageType = List;
     SourceTable = "Code Coverage";
-    Caption = 'Code Coverage Classic';
+    Caption = 'Coverage Code';
 
 
     layout

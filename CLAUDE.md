@@ -12,7 +12,7 @@ Business Central AL extension (publisher: ERP Development AS) that brings back t
 
 Allowed object ID range (from `app.json` `idRanges`):
 
-- **53575 – 53579**
+- **53575 – 53580**
 
 Only use IDs inside this range. Every object type has its own numbering, so check which IDs are already used for that type before you pick one. If the range is full, ask before extending `idRanges`.
 

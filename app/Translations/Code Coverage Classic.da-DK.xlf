@@ -1,316 +1,595 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
-  <file datatype="xml" source-language="en-US" target-language="da-DK" original="Code Coverage Classic.g.xlf">
+  <file datatype="xml" source-language="en-US" target-language="da-DK" original="Code Coverage Classic">
     <body>
       <group id="body">
         <trans-unit id="Table 4157194447 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Code Coverage Setup</source>
           <target>Konfiguration af Code Coverage</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table ERV Code Coverage Setup - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 4157194447 - Field 1663593181 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Primary Key</source>
           <target>Primær nøgle</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table ERV Code Coverage Setup - Field Primary Key - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 4157194447 - Field 4118725017 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Style Code hit</source>
           <target>Style Code hit</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table ERV Code Coverage Setup - Field Style Code hit - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 4157194447 - Field 4057674 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Style Code no hit</source>
           <target>Style Code no hit</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table ERV Code Coverage Setup - Field Style Code no hit - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 4157194447 - Field 582602722 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Style Functions</source>
           <target>Style Functions</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table ERV Code Coverage Setup - Field Style Functions - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 4157194447 - Field 3723254987 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Style Objects</source>
           <target>Style Objects</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table ERV Code Coverage Setup - Field Style Objects - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2147479708 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Code Coverage Classic</source>
-          <target>Code Coverage Classic</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <source>Coverage Code</source>
+          <target state="needs-adaptation">Code Coverage Classic</target>
+          <note from="XLIFF Sync" annotates="general" priority="1">Source text has changed. Please review the translation.</note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Code Classic - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2147479708 - Control 1735507514 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Line of code</source>
           <target>Line of code</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Code Classic - Control Line - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 2147479708 - Control 3320823955 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Line number in the object</source>
           <target>Line number in the object</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Code Classic - Control Line No. - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 2147479708 - Control 158172202 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Type of line</source>
           <target>Type of line</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Code Classic - Control Line Type - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 2147479708 - Control 495416724 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Number of times the line was executed.</source>
           <target>Number of times the line was executed.</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Code Classic - Control No. of Hits - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 2147479708 - Control 3711240756 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>ID of the object</source>
           <target>ID of the object</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Code Classic - Control Object ID - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 2147479708 - Control 1085746399 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Type of object</source>
           <target>Type of object</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Code Classic - Control Object Type - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 4157194447 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>ERP Code Coverage Setup</source>
           <target>ERP Code Coverage Setup</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Code Coverage Setup - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 4157194447 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>General Settings</source>
           <target>Generelle indstillinger</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Code Coverage Setup - Control General - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 4157194447 - Control 4118725017 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the style for code that was hit during coverage.</source>
           <target>Specifies the style for code that was hit during coverage.</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Code Coverage Setup - Control Style Code hit - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 4157194447 - Control 4057674 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the style for code that was not hit during coverage.</source>
           <target>Specifies the style for code that was not hit during coverage.</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Code Coverage Setup - Control Style Code no hit - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 4157194447 - Control 582602722 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the style for functions.</source>
           <target>Specifies the style for functions.</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Code Coverage Setup - Control Style Functions - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 4157194447 - Control 3723254987 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the style for objects</source>
           <target>Specifies the style for objects</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Code Coverage Setup - Control Style Objects - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 2212973325 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Code Coverage Classic</source>
           <target>Code Coverage Classic</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Coverage Classic - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2212973325 - Control 1117771840 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>The percentage of hits for this line.</source>
           <target>The percentage of hits for this line.</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Coverage Classic - Control HitRatio - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 2212973325 - Control 1117771840 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Hit Ratio %</source>
           <target>Hit Ratio %</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Coverage Classic - Control HitRatio - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2212973325 - Control 1735507514 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>The line of code2</source>
           <target>The line of code2</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Coverage Classic - Control Line - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 2212973325 - Control 1735507514 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Line</source>
           <target>Linje</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Coverage Classic - Control Line - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2212973325 - Action 3004954119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Open the code coverage details</source>
           <target>Open the code coverage details</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Coverage Classic - Action Code - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 2212973325 - Action 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Code</source>
           <target>Kode</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Coverage Classic - Action Code - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2212973325 - Action 1514883969 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Open the code coverage setup page</source>
           <target>Open the code coverage setup page</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Coverage Classic - Action Setup - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 2212973325 - Action 1514883969 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Setup</source>
           <target>Opsætning</target>
-          <target>Konfigurer</target>
-          <target>Konfiguration</target>
-          <target>Opsæt</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Coverage Classic - Action Setup - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2212973325 - Action 181504597 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Start the code coverage</source>
           <target>Start the code coverage</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Coverage Classic - Action Start Code Coverage - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 2212973325 - Action 181504597 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Start Code Coverage</source>
           <target>Start Code Coverage</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Coverage Classic - Action Start Code Coverage - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2212973325 - Action 25967797 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Stop the code coverage and show the results</source>
           <target>Stop the code coverage and show the results</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Coverage Classic - Action Stop Code Coverage - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 2212973325 - Action 25967797 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Stop Code Coverage</source>
           <target>Stop Code Coverage</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Coverage Classic - Action Stop Code Coverage - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 823821545 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customers (Edit)</source>
+          <target>Debitorer (Rediger)</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Customer List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 823821545 - Control 3168444338 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the address of the customer.</source>
+          <target>Angiver debitorens adresse.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Customer List - Control Address - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 823821545 - Control 2178647059 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the balance of the customer in local currency.</source>
+          <target>Angiver debitorens saldo i RV.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Customer List - Control Balance (LCY) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 823821545 - Control 3543129988 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies which transactions the customer is blocked from.</source>
+          <target>Angiver, hvilke transaktioner debitoren er spærret for.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Customer List - Control Blocked - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 823821545 - Control 714791889 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the city of the customer.</source>
+          <target>Angiver debitorens by.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Customer List - Control City - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 823821545 - Control 284764054 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the country/region of the customer.</source>
+          <target>Angiver debitorens land/område.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Customer List - Control Country/Region Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 823821545 - Control 3246865201 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the maximum credit, in local currency, that can be extended to the customer.</source>
+          <target>Angiver den maksimale kredit i RV, der kan ydes debitoren.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Customer List - Control Credit Limit (LCY) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 823821545 - Control 410940989 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the customer posting group of the customer.</source>
+          <target>Angiver debitorens debitorbogføringsgruppe.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Customer List - Control Customer Posting Group - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 823821545 - Control 1541011875 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the email address of the customer.</source>
+          <target>Angiver debitorens mailadresse.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Customer List - Control E-Mail - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 823821545 - Control 633819257 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the general business posting group of the customer.</source>
+          <target>Angiver debitorens virksomhedsbogføringsgruppe.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Customer List - Control Gen. Bus. Posting Group - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 823821545 - Control 2961552353 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the customer.</source>
+          <target>Angiver debitorens navn.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Customer List - Control Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 823821545 - Control 4200184881 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of the customer. Leave blank to use the number series.</source>
+          <target>Angiver debitorens nummer. Lad feltet være tomt for at bruge nummerserien.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Customer List - Control No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 823821545 - Control 966740350 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the payment terms of the customer.</source>
+          <target>Angiver debitorens betalingsbetingelser.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Customer List - Control Payment Terms Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 823821545 - Control 3986423421 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the phone number of the customer.</source>
+          <target>Angiver debitorens telefonnummer.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Customer List - Control Phone No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 823821545 - Control 3660300303 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the postal code of the customer.</source>
+          <target>Angiver debitorens postnummer.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Customer List - Control Post Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 823821545 - Control 1844012642 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the VAT business posting group of the customer.</source>
+          <target>Angiver debitorens momsvirksomhedsbogføringsgruppe.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Customer List - Control VAT Bus. Posting Group - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 691020650 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Items (Edit)</source>
+          <target>Varer (Rediger)</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Item List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 691020650 - Control 3967890522 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies if the item is an assembly BOM, meaning it has BOM components.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Item List - Control Assembly BOM - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 691020650 - Control 411531942 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the base unit used to measure the item.</source>
+          <target>Angiver den basisenhed, der bruges til at måle varen.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Item List - Control Base Unit of Measure - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 691020650 - Control 3543129988 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies that the item is blocked from being used in transactions.</source>
+          <target>Angiver, at varen er spærret og ikke kan bruges i transaktioner.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Item List - Control Blocked - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 691020650 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a description of the item.</source>
+          <target>Angiver en beskrivelse af varen.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Item List - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 691020650 - Control 1379140461 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of BOM component lines for the item.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Item List - Control ERV No. of BOM Components - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 691020650 - Control 2139693550 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the general product posting group of the item.</source>
+          <target>Angiver varens produktbogføringsgruppe.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Item List - Control Gen. Prod. Posting Group - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 691020650 - Control 2105307182 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how many units of the item are in inventory.</source>
+          <target>Angiver, hvor mange enheder af varen der er på lager.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Item List - Control Inventory - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 691020650 - Control 2037375551 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the inventory posting group of the item.</source>
+          <target>Angiver varens lagerbogføringsgruppe.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Item List - Control Inventory Posting Group - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 691020650 - Control 1037119892 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the category that the item belongs to.</source>
+          <target>Angiver den kategori, som varen tilhører.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Item List - Control Item Category Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 691020650 - Control 4200184881 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of the item. Leave blank to use the number series.</source>
+          <target>Angiver varens nummer. Lad feltet være tomt for at bruge nummerserien.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Item List - Control No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 691020650 - Control 1878130204 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the item is an inventory item, a non-inventory item, or a service.</source>
+          <target>Angiver, om varen er en lagervare, en ikke-lagervare eller en tjeneste.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Item List - Control Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 691020650 - Control 381961415 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the cost of one unit of the item.</source>
+          <target>Angiver kostprisen for én enhed af varen.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Item List - Control Unit Cost - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 691020650 - Control 2937233469 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the price of one unit of the item.</source>
+          <target>Angiver prisen for én enhed af varen.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Item List - Control Unit Price - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 691020650 - Control 236064653 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the VAT product posting group of the item.</source>
+          <target>Angiver varens momsproduktbogføringsgruppe.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Item List - Control VAT Prod. Posting Group - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2048289377 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vendors (Edit)</source>
+          <target>Kreditorer (Rediger)</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Vendor List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2048289377 - Control 3168444338 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the address of the vendor.</source>
+          <target>Angiver kreditorens adresse.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Vendor List - Control Address - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2048289377 - Control 2178647059 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the balance of the vendor in local currency.</source>
+          <target>Angiver kreditorens saldo i RV.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Vendor List - Control Balance (LCY) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2048289377 - Control 3543129988 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies which transactions the vendor is blocked from.</source>
+          <target>Angiver, hvilke transaktioner kreditoren er spærret for.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Vendor List - Control Blocked - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2048289377 - Control 714791889 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the city of the vendor.</source>
+          <target>Angiver kreditorens by.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Vendor List - Control City - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2048289377 - Control 284764054 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the country/region of the vendor.</source>
+          <target>Angiver kreditorens land/område.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Vendor List - Control Country/Region Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2048289377 - Control 1541011875 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the email address of the vendor.</source>
+          <target>Angiver kreditorens mailadresse.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Vendor List - Control E-Mail - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2048289377 - Control 633819257 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the general business posting group of the vendor.</source>
+          <target>Angiver kreditorens virksomhedsbogføringsgruppe.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Vendor List - Control Gen. Bus. Posting Group - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2048289377 - Control 2961552353 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the vendor.</source>
+          <target>Angiver kreditorens navn.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Vendor List - Control Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2048289377 - Control 4200184881 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of the vendor. Leave blank to use the number series.</source>
+          <target>Angiver kreditorens nummer. Lad feltet være tomt for at bruge nummerserien.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Vendor List - Control No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2048289377 - Control 966740350 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the payment terms of the vendor.</source>
+          <target>Angiver kreditorens betalingsbetingelser.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Vendor List - Control Payment Terms Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2048289377 - Control 3986423421 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the phone number of the vendor.</source>
+          <target>Angiver kreditorens telefonnummer.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Vendor List - Control Phone No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2048289377 - Control 3660300303 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the postal code of the vendor.</source>
+          <target>Angiver kreditorens postnummer.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Vendor List - Control Post Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2048289377 - Control 1844012642 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the VAT business posting group of the vendor.</source>
+          <target>Angiver kreditorens momsvirksomhedsbogføringsgruppe.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Vendor List - Control VAT Bus. Posting Group - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2048289377 - Control 3194161445 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the vendor posting group of the vendor.</source>
+          <target>Angiver kreditorens kreditorbogføringsgruppe.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV Vendor List - Control Vendor Posting Group - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 376045944 - Field 1379140461 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3276313895">
+          <source>Specifies the number of BOM component lines for the item.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension ERV Item - Field ERV No. of BOM Components - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 376045944 - Field 1379140461 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3276313895">
+          <source>No. of BOM Components</source>
+          <target>Antal styklistekomponenter</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension ERV Item - Field ERV No. of BOM Components - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 3041727802 - EnumValue 2792882736 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Ambiguous</source>
           <target>Ambiguous</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Enum ERV Code Coverage Styles - EnumValue Ambiguous - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 3041727802 - EnumValue 919421214 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>AmbiguousAccent</source>
           <target>AmbiguousAccent</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Enum ERV Code Coverage Styles - EnumValue AmbiguousAccent - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 3041727802 - EnumValue 1351826026 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Attention</source>
           <target>Attention</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Enum ERV Code Coverage Styles - EnumValue Attention - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 3041727802 - EnumValue 821543844 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>AttentionAccent</source>
           <target>AttentionAccent</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Enum ERV Code Coverage Styles - EnumValue AttentionAccent - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 3041727802 - EnumValue 1842024162 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Favorable</source>
           <target>Favorable</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Enum ERV Code Coverage Styles - EnumValue Favorable - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 3041727802 - EnumValue 782920908 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>FavorableAccent</source>
           <target>FavorableAccent</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Enum ERV Code Coverage Styles - EnumValue FavorableAccent - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 3041727802 - EnumValue 2672704373 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Standard</source>
           <target>Standard</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Enum ERV Code Coverage Styles - EnumValue Standard - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 3041727802 - EnumValue 1674860615 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>StandardAccent</source>
           <target>StandardAccent</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Enum ERV Code Coverage Styles - EnumValue StandardAccent - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 3041727802 - EnumValue 891678869 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Strong</source>
           <target>Strong</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Enum ERV Code Coverage Styles - EnumValue Strong - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 3041727802 - EnumValue 1391056551 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>StrongAccent</source>
           <target>StrongAccent</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Enum ERV Code Coverage Styles - EnumValue StrongAccent - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 3041727802 - EnumValue 1372092334 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>StrongSubtle</source>
           <target>StrongSubtle</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Enum ERV Code Coverage Styles - EnumValue StrongSubtle - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 3041727802 - EnumValue 2132554080 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>StrongSubtleAccent</source>
           <target>StrongSubtleAccent</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Enum ERV Code Coverage Styles - EnumValue StrongSubtleAccent - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 3041727802 - EnumValue 2463722134 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Subordinate</source>
           <target>Subordinate</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Enum ERV Code Coverage Styles - EnumValue Subordinate - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 3041727802 - EnumValue 1314024984 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>SubordinateAccent</source>
           <target>SubordinateAccent</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Enum ERV Code Coverage Styles - EnumValue SubordinateAccent - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 3041727802 - EnumValue 3131131531 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Subtle</source>
           <target>Subtle</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Enum ERV Code Coverage Styles - EnumValue Subtle - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 3041727802 - EnumValue 5941777 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>SubtleAccent</source>
           <target>SubtleAccent</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Enum ERV Code Coverage Styles - EnumValue SubtleAccent - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 3041727802 - EnumValue 2997326431 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Unfavorable</source>
           <target>Unfavorable</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Enum ERV Code Coverage Styles - EnumValue Unfavorable - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 3041727802 - EnumValue 109944829 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>UnfavorableAccent</source>
           <target>UnfavorableAccent</target>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Enum ERV Code Coverage Styles - EnumValue UnfavorableAccent - Property Caption</note>
         </trans-unit>
       </group>

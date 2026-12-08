@@ -9,5 +9,5 @@
         "ERPD"        
     ],
     "vim.useSystemClipboard": true,
-    "xliffSync.baseFile": "Code Coverage Classic.da-DK.xlf"
+    "xliffSync.baseFile": "Code Coverage Classic.g.xlf"
 }

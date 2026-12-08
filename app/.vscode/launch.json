@@ -2,6 +2,19 @@
     "version": "0.2.0",
     "configurations": [
         {
+            "name": "DanVals_Sandbox_2026-08-07",
+            "tenant": "88dbfd9f-5d8d-41f2-a96a-c4c098b6779f",
+            "request": "launch",
+            "type": "al",
+            "environmentType": "Sandbox",
+            "environmentName": "DanVals_Sandbox_2026-08-07",
+            "breakOnError": false,
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
+            "schemaUpdateMode": "ForceSync",
+        },
+        {
             "name": "DanVals Sandbox 08/12/25",
             "tenant": "88dbfd9f-5d8d-41f2-a96a-c4c098b6779f",
             "request": "launch",
