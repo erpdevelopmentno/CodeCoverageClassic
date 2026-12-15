@@ -7,5 +7,7 @@
     "al-test-runner.sendDebugTelemetry": false,
     "cSpell.words": [
         "ERPD"        
-    ]
+    ],
+    "vim.useSystemClipboard": true,
+    "xliffSync.baseFile": "Code Coverage Classic.g.xlf"
 }

@@ -1,4 +1,4 @@
-Page 72653575 "ERV Code Classic"
+Page 53575 "ERV Code Classic"
 {
     ApplicationArea = All;
     UsageCategory = Lists;
@@ -7,7 +7,7 @@ Page 72653575 "ERV Code Classic"
     ModifyAllowed = false;
     PageType = List;
     SourceTable = "Code Coverage";
-    Caption = 'Code Coverage Classic';
+    Caption = 'Coverage Code';
 
 
     layout
@@ -79,9 +79,22 @@ Page 72653575 "ERV Code Classic"
 
     trigger OnOpenPage()
     begin
-        ErvCodeCoverageSetup.Get();
+        if not ErvCodeCoverageSetup.Get() then
+            CreateSetup();
 
     end;
+
+    procedure CreateSetup()
+    begin
+        ErvCodeCoverageSetup.Init();
+        ErvCodeCoverageSetup."Style Code hit" := ErvCodeCoverageSetup."Style Code hit"::Favorable;
+        ErvCodeCoverageSetup."Style Code no hit" := ErvCodeCoverageSetup."Style Code no hit"::Standard;
+        ErvCodeCoverageSetup."Style Functions" := ErvCodeCoverageSetup."Style Functions"::Standard;
+        ErvCodeCoverageSetup."Style Objects" := ErvCodeCoverageSetup."Style Objects"::Standard;
+        ErvCodeCoverageSetup.Insert();
+
+    end;
+
 
     internal procedure GetStyle(StyleValue: Integer): Text[50]
     begin

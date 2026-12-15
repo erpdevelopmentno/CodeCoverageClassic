@@ -1,4 +1,4 @@
-table 72653577 "ERV Code Coverage Setup"
+table 53577 "ERV Code Coverage Setup"
 {
     Caption = 'Code Coverage Setup';
     DataClassification = CustomerContent;

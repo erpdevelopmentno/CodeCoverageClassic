@@ -1,4 +1,4 @@
-Page 72653576 "ERV Coverage Classic"
+Page 53576 "ERV Coverage Classic"
 {
     ApplicationArea = All;
     DeleteAllowed = false;
@@ -20,7 +20,7 @@ Page 72653576 "ERV Coverage Classic"
                 {
                     ApplicationArea = All;
                     Caption = 'Line';
-                    ToolTip = 'The line of code';
+                    ToolTip = 'The line of code2';
                 }
                 field(HitRatio; HitRatio)
                 {
